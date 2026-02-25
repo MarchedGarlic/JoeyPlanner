@@ -1,0 +1,11 @@
+{
+  "name": "joeyplanner",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend && .\\mvnw.cmd spring-boot:run",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:backend": "cd backend && .\\mvnw.cmd clean package -DskipTests",
+    "build:frontend": "cd frontend && npm run build",
+    "install:frontend": "cd frontend && npm install"
+  }
+}
